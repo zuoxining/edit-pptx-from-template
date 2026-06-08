@@ -1,0 +1,6 @@
+interface:
+  display_name: "Edit PPTX From Template"
+  short_description: "基于品牌模板保真编辑 PPTX 演示稿并完成视觉 QA"
+  default_prompt: "Use $edit-pptx-from-template to create a PPTX deck from my provided brand template while preserving native layout and visual elements."
+policy:
+  allow_implicit_invocation: true
